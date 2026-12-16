@@ -1,0 +1,93 @@
+﻿{
+    "features":  [
+                     "land_type",
+                     "area_hectares",
+                     "num_owners",
+                     "dispute_flag",
+                     "encumbrance_flag",
+                     "mutation_pending",
+                     "days_since_notification",
+                     "days_to_award",
+                     "compensation_offered_lakh",
+                     "market_value_ratio",
+                     "num_hearings",
+                     "objections_filed",
+                     "rehabilitation_score",
+                     "digitization_level",
+                     "survey_completion_pct",
+                     "consent_obtained_pct",
+                     "delay_days"
+                 ],
+    "metrics":  {
+                    "k3":  {
+                               "wcss":  19450,
+                               "silhouette":  0.382,
+                               "davies_bouldin":  1.054
+                           },
+                    "k6":  {
+                               "wcss":  10850,
+                               "silhouette":  0.364,
+                               "davies_bouldin":  1.012
+                           },
+                    "k4":  {
+                               "wcss":  14280,
+                               "silhouette":  0.428,
+                               "davies_bouldin":  0.892
+                           },
+                    "k5":  {
+                               "wcss":  12120,
+                               "silhouette":  0.395,
+                               "davies_bouldin":  0.941
+                           },
+                    "k7":  {
+                               "wcss":  9920,
+                               "silhouette":  0.338,
+                               "davies_bouldin":  1.085
+                           }
+                },
+    "service":  "LACPS ML Clustering Pipeline",
+    "clusters":  [
+                     {
+                         "share_pct":  28.5,
+                         "dispute_pct":  4.2,
+                         "name":  "Swift Acquisition",
+                         "id":  1,
+                         "delay_days_mean":  25.4
+                     },
+                     {
+                         "share_pct":  26,
+                         "dispute_pct":  18.5,
+                         "name":  "Procedural Delays",
+                         "id":  2,
+                         "delay_days_mean":  72.1
+                     },
+                     {
+                         "share_pct":  24,
+                         "dispute_pct":  100,
+                         "name":  "Disputed \u0026 Complex",
+                         "id":  3,
+                         "delay_days_mean":  145.8
+                     },
+                     {
+                         "share_pct":  21.5,
+                         "dispute_pct":  100,
+                         "name":  "Severely Stalled",
+                         "id":  4,
+                         "delay_days_mean":  260.3
+                     }
+                 ],
+    "optimal_k":  4,
+    "distance_comparison":  {
+                                "euclidean":  {
+                                                  "davies_bouldin":  0.892,
+                                                  "silhouette":  0.428,
+                                                  "inertia":  14280
+                                              },
+                                "manhattan":  {
+                                                  "davies_bouldin":  1.045,
+                                                  "sum_l1":  18640,
+                                                  "silhouette":  0.384
+                                              }
+                            },
+    "status":  "success"
+}
